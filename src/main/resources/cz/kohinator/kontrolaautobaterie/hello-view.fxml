@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.scene.control.Button?>
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.ColumnConstraints?>
@@ -30,5 +31,8 @@
       <TextField fx:id="txtNapeti2" GridPane.columnIndex="1" GridPane.rowIndex="3" />
       <TextField fx:id="txtProud1" GridPane.columnIndex="2" GridPane.rowIndex="2" />
       <TextField fx:id="txtProud2" GridPane.columnIndex="2" GridPane.rowIndex="3" />
+      <Label prefHeight="17.0" prefWidth="206.0" text="Vnitřní odpor baterie = " GridPane.rowIndex="4" />
+      <Button mnemonicParsing="false" onAction="#onBtnVypocti" prefHeight="25.0" prefWidth="196.0" text="Vypočti" GridPane.columnIndex="3" GridPane.rowIndex="3" />
+      <Label fx:id="lblVnitrniOdporBaterie" prefHeight="17.0" prefWidth="255.0" GridPane.columnIndex="1" GridPane.rowIndex="4" />
    </children>
 </GridPane>
